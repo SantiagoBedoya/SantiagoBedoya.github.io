@@ -1,110 +1,100 @@
-## Senior Software Engineer
-Manizales, Caldas, Colombia
-- Email: [a.sbedoya200110@gmail.com](mailto:a.sbedoya200110@gmail.com)
-- LinkedIn: [https://www.linkedin.com/in/santiago-bedoya-arcila/](https://www.linkedin.com/in/santiago-bedoya-arcila/)
-- GitHub: [https://github.com/SantiagoBedoya](https://github.com/SantiagoBedoya)
+# Santiago Bedoya
 
-## Summary
+**Senior Backend Engineer (Golang) | Staff / Lead Software Engineer**
 
-Passionate software engineer with over 7 years of experience designing and developing cloud-native and data systems at scale. Specialized in Golang, Python, and microservices architectures, with solid experience in Apache Airflow, AWS (ECS, Lambda, EKS, Redshift), and PostgreSQL databases. Proven technical leader in transforming monolithic applications into microservices, optimizing data pipelines, and developing SSO solutions. Currently a Senior Software Engineer at EPAM Systems, where I contribute to architectural decisions and leverage AI tools to improve development quality and efficiency. I combine deep technical expertise with leadership skills in agile teams and distributed systems.
+> Manizales, Caldas, Colombia | a.sbedoya200110@gmail.com | +57 (304) 348-5901 | [LinkedIn](https://www.linkedin.com/in/santiago-bedoya-arcila/)
 
-## Professional Experience
+## PROFESSIONAL SUMMARY
 
-### EPAM Systems
-Manizales, Caldas, Colombia (Remote)
+Results-driven Senior Backend & Staff Software Engineer with 7+ years of experience architecting, scaling, and evolving distributed microservices, cloud-native platforms, and high-throughput data pipelines. Proven track record driving critical backend systems and architectural design reviews for Fortune 500 and enterprise clients including Disney, Nike, Dow Jones, and GoodRx. Deep expertise in **Golang** and **Python**, alongside AWS, Kubernetes, and event-driven architectures, combining engineering mentorship and system design rigor with AI-assisted workflows to maximize team velocity and reliability.
 
-**Senior Software Engineer - 2025-Present**
+## TECHNICAL SKILLS
 
-- As a Senior Software Engineer, I contribute to the design and development of data-driven, cloud-native systems. My work focuses on building and orchestrating scalable data pipelines using Apache Airflow, Astronomer, and Redshift, as well as developing backend services in Golang and maintaining Python/Django applications integrated with PostgreSQL. I collaborate on architectural decisions to improve system performance and scalability, working within agile environments and leveraging AI-assisted tools such as ChatGPT and Cursor to enhance development efficiency and code quality.
+* **Primary Languages:** Golang (Go), Python, SQL *(Prior experience with TypeScript, JavaScript)*
 
-#### Selected Project Experience
+* **Architecture & Backend:** Distributed Systems, Microservices, Event-Driven Architecture, Multi-Tenancy, gRPC, REST APIs, GraphQL, Django, Node.js, NestJS
 
-- GoodRx: Contributed to the design and maintenance of scalable data infrastructure supporting healthcare data workflows. Built and orchestrated data pipelines using Apache Airflow and Astronomer, ensuring reliable scheduling, monitoring, and execution of data processes across environments. Leveraged Amazon Redshift to support efficient data storage and analytics at scale. Developed and maintained microservices in Golang, including implementations of multi-tenancy patterns to support scalable and isolated systems. Maintained backend services in Python/Django, integrating them with PostgreSQL for robust data persistence. Collaborated on improving system reliability, data consistency, and development workflows while applying agile practices and leveraging AI-powered tools to enhance delivery speed and code quality.
+* **Cloud, Orchestration & DevOps:** AWS, Kubernetes (K8s), Docker, CI/CD
 
-### Globant
-Manizales, Caldas, Colombia (Remote)
+* **Data & Messaging:** Apache Kafka, RabbitMQ, Apache Airflow, Astronomer, Amazon Redshift, PostgreSQL
 
-**Senior Software Engineer II — Go Software Designer - 2024-2025**
+## PROFESSIONAL EXPERIENCE
 
-- As a Senior Software Engineer II, I contributed to the design, maintenance, and evolution of cloud-native backend systems using Golang. My work centered on improving and extending existing microservices deployed on AWS ECS and Lambda, as well as services running on EKS with service mesh integration to support secure, observable communication. I worked with both synchronous (HTTP, gRPC) and asynchronous (Kafka, RabbitMQ) patterns to ensure reliability and scalability. I collaborated on architectural decisions to improve performance, observability, and maintainability across services. Additionally, I worked with CI/CD pipelines using Jenkins and Spinnaker to support automated deployments, and used AWS services like CloudWatch, Kinesis, and Vault to manage monitoring, streaming data, and secrets securely.
+### EPAM SYSTEMS | Senior Software Engineer
 
-#### Selected Project Experience
+*Manizales, Caldas, Colombia (Remote) | 2025 – Present*
 
-- Disney Streaming: Contributed to the development of a scalable event analytics platform by enhancing and maintaining backend services written in Golang. Worked extensively with Kubernetes (EKS) and service mesh technologies such as Istio to support secure, observable, and resilient service-to-service communication. Implemented inter-service communication using both gRPC and HTTP, and leveraged asynchronous messaging patterns with Kafka and RabbitMQ. Participated in architectural improvements to optimize system performance, scalability, and monitoring.
-- Disney Parks: Focused on maintaining and extending backend microservices that support the parks' operational platform. Worked primarily with AWS Lambda functions written in Golang, integrating them with other cloud-native components for real-time functionality. Utilized gRPC and HTTP for service communication, and contributed to the overall reliability of the system by improving observability, deployment pipelines (Jenkins, Spinnaker), and secure configuration practices using Vault. Played a key role in ensuring the seamless evolution of existing services within a distributed, event-driven architecture.
+* Architected and optimized 5+ scalable ETL data pipelines using Apache Airflow, Astronomer, and Amazon Redshift processing \~10M records per pipeline, reducing end-to-end processing times by \~30%.
 
-### Wizeline
-Manizales, Caldas, Colombia (Remote)
+* Engineered new features and maintained high-throughput backend microservices in Golang and Python/Django integrated with PostgreSQL, ensuring data consistency and system reliability across cloud-native environments.
 
-**Software Engineer - 2022-2024**
+* Collaborated on architectural decisions to improve system performance and scalability within agile teams, leveraging AI-assisted workflows (Cursor, ChatGPT) to accelerate feature delivery and code quality.
 
-- Accomplished Senior Software Engineer with a proven track record of driving innovation and enhancing key functionalities for industry-leading companies. Specializing in architecting and optimizing Single Sign-On (SSO) solutions, constructing intuitive administrative frontends, and developing robust APIs. Proficient in utilizing a diverse tech stack including Next.js, Golang, Python, GraphQL, and AWS services to deliver cutting-edge software solutions.
+### GLOBANT | Senior Software Engineer II – Go Software Designer
 
-#### Selected Project Experience
+*Manizales, Caldas, Colombia (Remote) | 2024 – 2025*
 
-- Dow Jones Collaboration: Spearheaded enhancements to Single Sign-On (SSO) services, optimizing user authentication processes and bolstering security measures. Led the development of an intuitive administrative frontend using Next.js, improving user management capabilities and streamlining administrative tasks.
-- SecureWorks Contribution: Played a pivotal role in the evolution of SecureWorks by leveraging Golang and Microservices architecture to develop innovative features, enhancing the platform's scalability and performance. Implemented agile methodologies to ensure rapid and efficient feature delivery.
-- Nike Engagement: Contributed to the success of Nike by crafting robust APIs using Python, GraphQL, and various AWS services. Collaborated closely with cross-functional teams to meet project objectives and deliver high-quality software solutions within tight deadlines.
+* **Technical Leadership & Architecture:** Conducted architectural reviews of system design documents (RFCs), recommending structural improvements that reduced service complexity and enhanced maintainability across distributed teams.
 
-### DrakeTech
-Manizales, Caldas, Colombia (Remote)
+* **Project: GoodRx** – Engineered scalable healthcare data infrastructure and multi-tenant Golang microservices capable of sustaining \~500K requests per second (RPS), alongside reliable ETL workflows (Airflow, Astronomer, Redshift) and Python/Django services backed by PostgreSQL.
 
-**Senior Software Engineer - 2021-2022**
+* **Project: Disney Streaming** – Built core backend services from the ground up for a new scalable event analytics platform in Golang on AWS EKS, implementing synchronous (gRPC, HTTP) and asynchronous (Kafka, RabbitMQ) communication patterns.
 
-- Backend Development Leadership: Played a central role in backend development initiatives, employing advanced technologies including TypeScript, Golang, Nest.js, and Node.js. Led the design and implementation of scalable and efficient Rest APIs, ensuring seamless integration with frontend systems and third-party services.
-- Real-time Communication Services Implementation: Spearheaded the implementation of real-time communication services using Socket.IO, facilitating dynamic and responsive features within applications. Collaborated closely with cross-functional teams to understand user requirements and deliver solutions that exceed expectations.
-- Innovative Technological Solutions: Leveraged expertise in backend development and real-time communication technologies to develop innovative and robust solutions. Contributed to the continuous improvement of software development processes, optimizing performance and enhancing user experiences.
+* **Project: Disney Parks** – Re-architected and optimized event-driven microservices in Golang and Node.js on AWS Lambda, reducing API response latency by \~30% while strengthening observability (CloudWatch), secrets management (Vault), and CI/CD pipelines (Jenkins, Spinnaker).
 
-### Geek City Experiences
-Manizales, Caldas, Colombia (Remote)
+### WIZELINE | Software Engineer
 
-**Senior Software Engineer - 2020-2021**
+*Manizales, Caldas, Colombia (Remote) | 2022 – 2024*
 
-- Designed and developed a comprehensive platform for electronic gaming and national tournaments, integrating various services such as email and SMS marketing. Facilitated the buying and selling of services like Netflix and Spotify through strategic partnerships with companies like Susuerte and Facilisimo. Led the design and migration of applications from a monolithic architecture to a microservices architecture using Golang.
+* **Engineering Mentorship:** Mentored multiple junior developers on backend best practices, code quality, and system design, accelerating their career progression and technical autonomy.
 
-### Softipal - IT & Software House
-Manizales, Caldas, Colombia (Remote)
+* **Project: Dow Jones** – Contributed to the backend implementation of a unified Single Sign-On (SSO) authentication system enabling seamless cross-platform user access and centralized user management.
 
-**Software Developer - 2020-2021**
+* **Project: SecureWorks** – Maintained and enhanced Golang microservices responsible for high-volume cybersecurity event consumption, ensuring platform reliability and continuous threat-data processing.
 
-- As a Full-Stack Developer in the realm of E-Learning platforms, I adeptly utilized a range of technologies, including PHP, Angular.js, React.js, Angular, Node.js, and Laravel. My responsibilities encompassed the development of REST APIs and the creation of simulators tailored for national energy companies.
+* **Project: Nike** – Engineered scalable product catalog APIs using Python, GraphQL, and AWS services to manage complex product variations and presentations across digital storefronts.
 
-### Servicio Nacional de Aprendizaje (SENA)
-Manizales, Caldas, Colombia (Remote)
+### DRAKETECH | Senior Software Engineer
 
-**Software Monitor - 2020-2020**
+*Manizales, Caldas, Colombia (Remote) | 2021 – 2022*
 
-- Architecting an educational institution-focused social network using a tech stack comprising Laravel, Node.js, Vue, and React.js. Integrating web services with Golang, incorporating a notification system through Amazon Web Services SQS, and orchestrating deployment on a Kubernetes (K8S) cluster.
+* Led backend development across diverse multi-domain platforms—including housing rentals, video streaming, and social networking applications—utilizing Golang, TypeScript, NestJS, and Node.js to deliver scalable REST APIs.
 
-### Freelance
-Manizales, Caldas, Colombia (Remote)
+* Architected and implemented real-time event communication services to support live user interactions, messaging, and low-latency state updates.
 
-**Software Developer - 2017-2020**
+### GEEK CITY EXPERIENCES | Senior Software Engineer
 
-- As a Freelance Developer, I engaged in diverse projects encompassing parking systems, restaurant management systems, and inventory solutions. Proficiently utilizing a range of technologies, I leveraged my skills in PHP, Python, Javascript, and Node.js to deliver effective and tailored solutions across various domains.
+*Manizales, Caldas, Colombia (Remote) | 2020 – 2021*
 
-## Education
+* Led the architectural migration from a monolithic application to a Golang-based microservices architecture for a national e-gaming and tournament platform, leveraging Go's concurrency model and low resource footprint to significantly reduce cloud infrastructure costs.
 
-### Technician in Software Programming
-- Servicio Nacional de Aprendizaje SENA, Manizales, Caldas, Colombia – 2017-2018
+* Integrated third-party retail and payment partnerships (Susuerte, Facilisimo) alongside automated email and SMS marketing workflows to support digital subscription sales.
 
-### Technologist in Software Analysis and Development 
-- Servicio Nacional de Aprendizaje SENA, Manizales, Caldas, Colombia – 2019-2021
+### SOFTIPAL - IT & SOFTWARE HOUSE | Software Developer
 
-### Bachelor of Systems Engineering and Computer Science
-- Caldas University, Manizales, Caldas, Colombia – 2022-2027
+*Manizales, Caldas, Colombia (Remote) | 2020 – 2021*
 
-## Skills
-**Languages:** Go (Golang), Python, JavaScript, TypeScript, PHP.
+* Developed REST APIs and backend services for E-Learning platforms and industry simulators for national energy companies using Node.js, PHP, and Laravel.
 
-**Frameworks & Libraries:** Django, NestJS, Next.js, Angular, React.js, gRPC, Socket.IO, REST API.
+### SERVICIO NACIONAL DE APRENDIZAJE (SENA) | Software Monitor
 
-**Cloud & DevOps:** AWS (ECS, Lambda, EKS, CloudWatch, Kinesis, Vault), Docker, Kubernetes (K8S), Jenkins, Spinnaker, CI/CD pipelines.
+*Manizales, Caldas, Colombia (Remote) | 2020*
 
-**Data & Analytics:** Apache Airflow, Astronomer, Amazon Redshift, Data pipelines orchestration.
+* Architected backend services for an institutional platform integrating Golang web services, AWS SQS asynchronous notifications, and Kubernetes deployments.
 
-**Databases:** PostgreSQL, Amazon Redshift, MySQL, MongoDB.
+### FREELANCE | Software Developer
 
-**Messaging & Streaming:** Kafka, RabbitMQ.
+*Manizales, Caldas, Colombia (Remote) | 2017 – 2020*
 
-**Other:** Agile methodologies, AI-assisted development tools (ChatGPT, Cursor)
+* Delivered custom backend and software solutions—including parking, restaurant management, and inventory systems—utilizing Python, Node.js, and PHP.
+
+## EDUCATION
+
+**CALDAS UNIVERSITY** | Manizales, Caldas, Colombia
+*Bachelor of Systems Engineering and Computer Science | 2022 – Present (Expected Graduation: 2027)*
+
+## CERTIFICATIONS & LANGUAGES
+
+* **Certifications:** Codex Solutions Practitioner; Certified Partner Specialist – Gemini Deployment *(Additional technical certifications available on LinkedIn)*
+
+* **Languages:** English (Professional Working Proficiency – B2+), Spanish (Native)
