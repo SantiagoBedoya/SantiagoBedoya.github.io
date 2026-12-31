@@ -1,99 +1,121 @@
-# Santiago Bedoya
+<h1 align="center">Santiago Bedoya</h1>
 
-**Senior Backend Engineer (Golang) | Staff / Lead Software Engineer**
-Manizales, Caldas, Colombia | a.sbedoya200110@gmail.com | [LinkedIn](https://www.linkedin.com/in/santiago-bedoya-arcila/)
+<p align="center">
+  <strong>Senior Backend Engineer · Go · Python · Distributed Systems &amp; AI Agents</strong><br/>
+  Manizales, Colombia · 7+ years scaling cloud backends
+</p>
 
-## PROFESSIONAL SUMMARY
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="https://www.linkedin.com/in/santiago-bedoya-arcila/">LinkedIn</a> ·
+  <a href="mailto:a.sbedoya200110@gmail.com">Email</a>
+</p>
 
-Results-driven Senior Backend & Staff Software Engineer with 7+ years of experience architecting, scaling, and evolving distributed microservices, cloud-native platforms, and high-throughput data pipelines. Proven track record driving critical backend systems and architectural design reviews for Fortune 500 and enterprise clients including Disney, Nike, Dow Jones, and GoodRx. Deep expertise in **Golang** and **Python**, alongside AWS, Kubernetes, and event-driven architectures, combining engineering mentorship and system design rigor with AI-assisted workflows to maximize team velocity and reliability.
+<p align="center">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logoColor=white" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logoColor=white" />
+  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&amp;logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logoColor=white" />
+  <img alt="gRPC" src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&amp;logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logoColor=white" />
+</p>
 
-## TECHNICAL SKILLS
+---
 
-* **Primary Languages:** Golang (Go), Python, SQL *(Prior experience with TypeScript, JavaScript)*
+## About
 
-* **Architecture & Backend:** Distributed Systems, Microservices, Event-Driven Architecture, Multi-Tenancy, gRPC, REST APIs, GraphQL, Django, Node.js, NestJS
+Backend engineer with **7+ years** designing and scaling distributed systems, cloud-native microservices, and high-throughput data pipelines. I work primarily in **Go** and **Python**, with deep experience in event-driven architectures, system design, and production reliability.
 
-* **Cloud, Orchestration & DevOps:** AWS, Kubernetes (K8s), Docker, CI/CD
+Currently focused on **AI agents** — multi-agent systems, tool-calling loops, and evaluation-driven development.
 
-* **Data & Messaging:** Apache Kafka, RabbitMQ, Apache Airflow, Astronomer, Amazon Redshift, PostgreSQL
+## Impact Highlights
 
-## PROFESSIONAL EXPERIENCE
+| ~500K RPS | ~30% lower latency | ~10M records / pipeline | 7+ years |
+| :---: | :---: | :---: | :---: |
+| Architected multi-tenant Go microservices sustaining ~500K requests per second | Re-architected event-driven services, reducing API response latency by ~30% | Built and optimized ETL pipelines processing ~10M records each, cutting end-to-end time by ~30% | Designing and scaling backend systems across cloud-native platforms |
 
-### EPAM SYSTEMS | Senior Software Engineer
+## Featured Projects
 
-*Manizales, Caldas, Colombia (Remote) | 2025 – Present*
+| Project | Overview | Stack |
+| --- | --- | --- |
+| **[github-code-review-agent](https://github.com/SantiagoBedoya/github-code-review-agent)** | Multi-agent AI code review bot for GitHub Pull Requests, optimized with a contextual multi-armed bandit | Python · FastAPI · n8n · LLM |
+| **[ai-agents-lab](https://github.com/SantiagoBedoya/ai-agents-lab)** | Hands-on monorepo building one real-world AI agent project per framework, with tests and evaluation sets | Python · LLM · Agents |
+| **[gym-bot-telegram](https://github.com/SantiagoBedoya/gym-bot-telegram)** | AI-powered personal training assistant Telegram bot with an agentic tool-calling loop | Go · Telegram API · PostgreSQL · LLM |
+| **[conveyor-automation](https://github.com/SantiagoBedoya/conveyor-automation)** | IoT monitoring and control system for a conveyor belt with real-time dashboards | Go · WebSockets · PostgreSQL · ESP32 |
 
-* Architected and optimized 5+ scalable ETL data pipelines using Apache Airflow, Astronomer, and Amazon Redshift processing \~10M records per pipeline, reducing end-to-end processing times by \~30%.
+More projects: [winkeys](https://github.com/SantiagoBedoya/winkeys) · [drf-doctorapp](https://github.com/SantiagoBedoya/drf-doctorapp) · [wr](https://github.com/SantiagoBedoya/wr) · [down](https://github.com/SantiagoBedoya/down)
 
-* Engineered new features and maintained high-throughput backend microservices in Golang and Python/Django integrated with PostgreSQL, ensuring data consistency and system reliability across cloud-native environments.
+## Current Focus
 
-* Collaborated on architectural decisions to improve system performance and scalability within agile teams, leveraging AI-assisted workflows (Cursor, ChatGPT) to accelerate feature delivery and code quality.
+I'm building **AI agents that do real work**: multi-agent code review, tool-calling agents with persistent state, and reproducible evaluations across agent frameworks. The goal is to understand what each approach is good at — and what it costs in flexibility, debuggability, and lock-in.
 
-### GLOBANT | Senior Software Engineer II – Go Software Designer
+## Tech Stack
 
-*Manizales, Caldas, Colombia (Remote) | 2024 – 2025*
+- **Languages:** Go, Python, SQL
+- **Architecture:** distributed systems, microservices, event-driven architecture, multi-tenancy, gRPC, REST, GraphQL
+- **Cloud & DevOps:** AWS, Kubernetes, Docker, CI/CD
+- **Data & messaging:** Kafka, RabbitMQ, Airflow, Redshift, PostgreSQL
+- **Frameworks:** Django, FastAPI, Gin, Echo, NestJS, Node.js
+- **AI:** LLM APIs, tool calling / agentic loops, evaluation-driven development
 
-* **Technical Leadership & Architecture:** Conducted architectural reviews of system design documents (RFCs), recommending structural improvements that reduced service complexity and enhanced maintainability across distributed teams.
+## Experience
 
-* **Project: GoodRx** – Engineered scalable healthcare data infrastructure and multi-tenant Golang microservices capable of sustaining \~500K requests per second (RPS), alongside reliable ETL workflows (Airflow, Astronomer, Redshift) and Python/Django services backed by PostgreSQL.
+### Senior Software Engineer · 2025 – Present
 
-* **Project: Disney Streaming** – Built core backend services from the ground up for a new scalable event analytics platform in Golang on AWS EKS, implementing synchronous (gRPC, HTTP) and asynchronous (Kafka, RabbitMQ) communication patterns.
+- Architected and optimized 5+ scalable ETL data pipelines using Airflow and Redshift, processing ~10M records per pipeline and reducing end-to-end processing times by ~30%.
+- Engineered and maintained high-throughput backend microservices in Go and Python/Django integrated with PostgreSQL, ensuring data consistency and reliability across cloud-native environments.
+- Contributed to architectural decisions and adopted AI-assisted workflows to improve delivery speed and code quality.
 
-* **Project: Disney Parks** – Re-architected and optimized event-driven microservices in Golang and Node.js on AWS Lambda, reducing API response latency by \~30% while strengthening observability (CloudWatch), secrets management (Vault), and CI/CD pipelines (Jenkins, Spinnaker).
+### Senior Software Engineer II – Go Software Designer · 2024 – 2025
 
-### WIZELINE | Software Engineer
+- Conducted architectural reviews of system design documents (RFCs), recommending structural improvements that reduced service complexity and improved maintainability across distributed teams.
+- Engineered a healthcare data infrastructure and multi-tenant Go microservices sustaining ~500K requests per second (RPS), alongside ETL workflows (Airflow, Redshift) and Python/Django services backed by PostgreSQL.
+- Built core backend services for a scalable event analytics platform in Go on AWS EKS, implementing synchronous (gRPC, HTTP) and asynchronous (Kafka, RabbitMQ) communication patterns.
+- Re-architected event-driven microservices in Go and Node.js on AWS Lambda, reducing API response latency by ~30% while strengthening observability (CloudWatch), secrets management (Vault), and CI/CD pipelines (Jenkins, Spinnaker).
 
-*Manizales, Caldas, Colombia (Remote) | 2022 – 2024*
+### Software Engineer · 2022 – 2024
 
-* **Engineering Mentorship:** Mentored multiple junior developers on backend best practices, code quality, and system design, accelerating their career progression and technical autonomy.
+- Mentored junior developers on backend best practices, code quality, and system design.
+- Contributed to the backend implementation of a unified Single Sign-On (SSO) authentication system enabling cross-platform access and centralized user management.
+- Maintained and enhanced Go microservices for high-volume cybersecurity event consumption, ensuring reliability and continuous threat-data processing.
+- Engineered scalable product catalog APIs using Python, GraphQL, and AWS services to manage complex product variations across digital storefronts.
 
-* **Project: Dow Jones** – Contributed to the backend implementation of a unified Single Sign-On (SSO) authentication system enabling seamless cross-platform user access and centralized user management.
+### Senior Software Engineer · 2021 – 2022
 
-* **Project: SecureWorks** – Maintained and enhanced Golang microservices responsible for high-volume cybersecurity event consumption, ensuring platform reliability and continuous threat-data processing.
+- Led backend development across multi-domain platforms — housing rentals, video streaming, and social networking — using Go, TypeScript, NestJS, and Node.js to deliver scalable REST APIs.
+- Architected real-time event communication services supporting live interactions, messaging, and low-latency state updates.
 
-* **Project: Nike** – Engineered scalable product catalog APIs using Python, GraphQL, and AWS services to manage complex product variations and presentations across digital storefronts.
+### Senior Software Engineer · 2020 – 2021
 
-### DRAKETECH | Senior Software Engineer
+- Led the architectural migration from a monolith to a Go microservices architecture for a national e-gaming and tournament platform, using Go's concurrency model and low resource footprint to significantly reduce cloud infrastructure costs.
+- Integrated retail and payment partnerships alongside automated email and SMS marketing workflows to support digital subscription sales.
 
-*Manizales, Caldas, Colombia (Remote) | 2021 – 2022*
+### Software Developer · 2020 – 2021
 
-* Led backend development across diverse multi-domain platforms—including housing rentals, video streaming, and social networking applications—utilizing Golang, TypeScript, NestJS, and Node.js to deliver scalable REST APIs.
+- Developed REST APIs and backend services for e-learning platforms and industry simulators using Node.js, PHP, and Laravel.
 
-* Architected and implemented real-time event communication services to support live user interactions, messaging, and low-latency state updates.
+### Software Monitor · 2020
 
-### GEEK CITY EXPERIENCES | Senior Software Engineer
+- Architected backend services integrating Go web services, AWS SQS asynchronous notifications, and Kubernetes deployments.
 
-*Manizales, Caldas, Colombia (Remote) | 2020 – 2021*
+### Freelance Software Developer · 2017 – 2020
 
-* Led the architectural migration from a monolithic application to a Golang-based microservices architecture for a national e-gaming and tournament platform, leveraging Go's concurrency model and low resource footprint to significantly reduce cloud infrastructure costs.
+- Delivered custom backend and software solutions — parking, restaurant management, and inventory systems — using Python, Node.js, and PHP.
 
-* Integrated third-party retail and payment partnerships (Susuerte, Facilisimo) alongside automated email and SMS marketing workflows to support digital subscription sales.
+## Education, Certifications & Languages
 
-### SOFTIPAL - IT & SOFTWARE HOUSE | Software Developer
+- **Education:** Bachelor of Systems Engineering and Computer Science (in progress, expected 2027)
+- **Certifications:** Codex Solutions Practitioner · Certified Partner Specialist – Gemini Deployment — more on [LinkedIn](https://www.linkedin.com/in/santiago-bedoya-arcila/)
+- **Languages:** English (Professional Working Proficiency – B2+) · Spanish (Native)
 
-*Manizales, Caldas, Colombia (Remote) | 2020 – 2021*
+## Let's Connect
 
-* Developed REST APIs and backend services for E-Learning platforms and industry simulators for national energy companies using Node.js, PHP, and Laravel.
-
-### SERVICIO NACIONAL DE APRENDIZAJE (SENA) | Software Monitor
-
-*Manizales, Caldas, Colombia (Remote) | 2020*
-
-* Architected backend services for an institutional platform integrating Golang web services, AWS SQS asynchronous notifications, and Kubernetes deployments.
-
-### FREELANCE | Software Developer
-
-*Manizales, Caldas, Colombia (Remote) | 2017 – 2020*
-
-* Delivered custom backend and software solutions—including parking, restaurant management, and inventory systems—utilizing Python, Node.js, and PHP.
-
-## EDUCATION
-
-**CALDAS UNIVERSITY** | Manizales, Caldas, Colombia
-*Bachelor of Systems Engineering and Computer Science | 2022 – Present (Expected Graduation: 2027)*
-
-## CERTIFICATIONS & LANGUAGES
-
-* **Certifications:** Codex Solutions Practitioner; Certified Partner Specialist – Gemini Deployment *(Additional technical certifications available on LinkedIn)*
-
-* **Languages:** English (Professional Working Proficiency – B2+), Spanish (Native)
+<p align="center">
+  <a href="https://www.linkedin.com/in/santiago-bedoya-arcila/">LinkedIn</a> ·
+  <a href="mailto:a.sbedoya200110@gmail.com">a.sbedoya200110@gmail.com</a> ·
+  <a href="https://github.com/SantiagoBedoya">GitHub</a> ·
+  <a href="https://santiagobedoya.github.io">Portfolio / CV</a>
+</p>
