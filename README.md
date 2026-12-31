@@ -1,7 +1,7 @@
 # Santiago Bedoya
 
 **Senior Backend Engineer (Golang) | Staff / Lead Software Engineer**
-Manizales, Caldas, Colombia | a.sbedoya200110@gmail.com | +57 (304) 348-5901 | [LinkedIn](https://www.linkedin.com/in/santiago-bedoya-arcila/)
+Manizales, Caldas, Colombia | a.sbedoya200110@gmail.com | [LinkedIn](https://www.linkedin.com/in/santiago-bedoya-arcila/)
 
 ## PROFESSIONAL SUMMARY
 
